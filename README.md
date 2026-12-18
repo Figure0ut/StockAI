@@ -94,4 +94,4 @@ The AI feature relies on a custom `POST /analyze-stock` endpoint. When triggered
 
 ---
 
-*Designed and built by Pablo Bernal.*
+*Designed and built by Pablo Bernal* · [Portfolio](https://figure0ut.github.io/portafolio-pablo/) · [LinkedIn](https://www.linkedin.com/in/pablobernal-dev/) · [GitHub](https://github.com/Figure0ut)
